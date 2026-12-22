@@ -5,6 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test, type TestContext } from "node:test";
 import { neuerUnterordner, pfadIm, pruefeZielordner, speichereBeleg } from "../apps/local/dateiausgabe.ts";
+import { HAFTUNG_VERSION } from "../apps/local/einstellungen.ts";
 import type { Exportstand } from "../apps/local/export.ts";
 import { starteProgramm } from "../apps/local/programm.ts";
 import type { HttpAnfrage } from "../packages/core/bexio-client.ts";
@@ -176,6 +177,18 @@ test("Token: Haftungshinweis, ungültig, ohne Berechtigung, vergessen", async (t
   const vorher = s.aufrufe.length;
   assert.equal((await s.api("POST", "vorschau", ZEITRAUM)).wert.fehler, "nicht_verbunden");
   assert.equal(s.aufrufe.length, vorher);
+});
+
+test("geänderter Haftungshinweis muss neu bestätigt werden", async (t) => {
+  const konfigOrdner = await ordner(t);
+  const datei = join(konfigOrdner, "einstellungen.json");
+  for (const [version, bestaetigt] of [[HAFTUNG_VERSION - 1, false], [HAFTUNG_VERSION, true]] as const) {
+    await writeFile(datei, JSON.stringify({ haftungVersion: version }));
+    const { server, beende } = await starteProgramm({ konfigOrdner });
+    const antwort = await fetch(`${server.ursprung}/api/zustand`, { headers: { "X-Sitzung": server.schluessel } });
+    await beende();
+    assert.equal(((await antwort.json()) as { haftungBestaetigt: boolean }).haftungBestaetigt, bestaetigt);
+  }
 });
 
 test("fremde Seiten, falscher Schlüssel und fremder Host werden abgewiesen", async (t) => {

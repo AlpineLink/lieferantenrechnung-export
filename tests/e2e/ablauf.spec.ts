@@ -61,6 +61,8 @@ async function ladeVorschau(page: Seite): Promise<void> {
 
 test("vom Token bis zum fertigen Export", async ({ page, umgebung }, info) => {
   expect(page.url()).toBe(`${umgebung.programm.server.ursprung}/`);
+  await expect(page.getByText("Die AlpineLink GmbH schliesst jede Haftung")).toBeVisible();
+  await expect(page.getByRole("contentinfo")).toHaveText("© 2026 AlpineLink GmbH · Unabhängiges Werkzeug, kein Angebot der bexio AG. Nutzung auf eigenes Risiko, Haftung ausgeschlossen.");
   await verbinde(page);
   await expect(page.getByText("Verbunden mit Testfirma GmbH")).toBeVisible();
   await ladeVorschau(page);

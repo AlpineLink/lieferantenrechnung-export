@@ -14,6 +14,9 @@ export const TEXTE = {
     "Prüfe den Export auf Vollständigkeit, bevor du dich darauf verlässt. Dein Token gibt Vollzugriff auf deine " +
     "Firmendaten in bexio: Gib ihn niemandem weiter und lösche ihn nach dem Export im Entwicklerportal. " +
     "Das Programm läuft auf deinem Gerät und sendet deine Daten an niemanden ausser bexio.",
+  haftungAusschluss:
+    "Die AlpineLink GmbH schliesst jede Haftung für Schäden aus der Nutzung dieses Programms aus, soweit gesetzlich zulässig. " +
+    "Das gilt insbesondere für unvollständige oder fehlerhafte Exporte und für Datenverlust.",
   aufbewahrung: "Der Export ist eine Arbeitskopie und kein Nachweis einer gesetzeskonformen Archivierung.",
   haftungBestaetigen: "Ich habe den Hinweis gelesen und bin einverstanden.",
   tokenTitel: "Mit bexio verbinden",
@@ -49,7 +52,9 @@ export const TEXTE = {
   endeTitel: "Programm beendet",
   endeText: "Der Token ist gelöscht. Du kannst diesen Tab schliessen.",
   tokenLoeschen: "Token im bexio-Entwicklerportal löschen",
-  fuss: "Unabhängiges Werkzeug, kein Angebot der bexio AG.",
+  fuss:
+    "© 2026 AlpineLink GmbH · Unabhängiges Werkzeug, kein Angebot der bexio AG. " +
+    "Nutzung auf eigenes Risiko, Haftung ausgeschlossen.",
 };
 
 export const LADEN = "Wird geladen …";

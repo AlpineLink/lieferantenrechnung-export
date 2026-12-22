@@ -211,6 +211,12 @@ Das Programm lässt ausschliesslich diese Endpunkte zu, plus einen lesenden Endp
 Textentwurf, vor der Veröffentlichung juristisch prüfen:
  
 > Dies ist ein unabhängiges Werkzeug und kein Angebot der bexio AG. Die Nutzung erfolgt auf eigenes Risiko. Prüfe den Export auf Vollständigkeit, bevor du dich darauf verlässt. Dein Token gibt Vollzugriff auf deine Firmendaten in bexio: Gib ihn niemandem weiter und lösche ihn nach dem Export im Entwicklerportal. Das Programm läuft auf deinem Gerät und sendet deine Daten an niemanden ausser bexio.
+>
+> Die AlpineLink GmbH schliesst jede Haftung für Schäden aus der Nutzung dieses Programms aus, soweit gesetzlich zulässig. Das gilt insbesondere für unvollständige oder fehlerhafte Exporte und für Datenverlust.
+
+Fusszeile auf jeder Ansicht:
+
+> © 2026 AlpineLink GmbH · Unabhängiges Werkzeug, kein Angebot der bexio AG. Nutzung auf eigenes Risiko, Haftung ausgeschlossen.
  
 ## 8. Umsetzung
  
@@ -270,7 +276,7 @@ Textentwurf, vor der Veröffentlichung juristisch prüfen:
  
 1. Soll das Angebot gratis bleiben, und wer leistet Support?
 2. Unter welcher Lizenz wird der Quellcode veröffentlicht?
-3. Tritt die AlpineLink GmbH als Herausgeberin auf?
+3. ~~Tritt die AlpineLink GmbH als Herausgeberin auf?~~ Entschieden am 22.12.2026: Ja.
 4. Gilt Ziffer 4.4 der Marketplace-AGB für kundeneigene Tokens?
 5. Reicht Chrome und Edge für Etappe 2, oder braucht es auch Firefox und Safari?
  

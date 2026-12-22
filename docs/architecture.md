@@ -15,7 +15,6 @@ Grundlage: [ANFORDERUNGEN.md](../ANFORDERUNGEN.md), Version 2.
 | `apps/local/einstellungen.ts` | Gemerkte Vorlage, Zielordner und Bestätigung des Haftungshinweises |
 | `ui` | Oberfläche ohne Framework. Texte in `ui/texte.ts`, Fehlertexte in `packages/core/meldungen.ts` |
 | `scripts/build.ts` | Übersetzt nach `dist` |
-| `scripts/machbarkeit.ts` | Prüfskript aus Etappe 0, eigenständig |
 | `tests` | `node:test` und Playwright (`tests/e2e`) gegen ein simuliertes bexio |
 
 `apps/extension` folgt in Etappe 2.
@@ -36,6 +35,9 @@ Grundlage: [ANFORDERUNGEN.md](../ANFORDERUNGEN.md), Version 2.
 - `Host` muss exakt stimmen (Schutz vor DNS-Rebinding), `POST` verlangt den eigenen `Origin`.
 - Nur die Dateien der Oberfläche sind ohne Schlüssel abrufbar. Sie enthalten keine Daten.
 
+**Haftungshinweis**
+- Die Bestätigung wird mit einer Versionsnummer gespeichert (`HAFTUNG_VERSION` in `einstellungen.ts`). Bei geändertem Text erhöhen, dann müssen alle neu bestätigen.
+
 **Dateien**
 - Jeder Export erhält einen neuen Unterordner im gewählten Zielordner.
 - Belege werden als `.part` geschrieben, mit der Grösse aus bexio verglichen und erst dann umbenannt.
@@ -47,7 +49,7 @@ Grundlage: [ANFORDERUNGEN.md](../ANFORDERUNGEN.md), Version 2.
 
 ## Erkenntnisse zur bexio-API
 
-Mit echtem Konto geprüft am 22.12.2026 (ein Monat, 16 Rechnungen):
+Mit echtem Konto geprüft am 22.12.2026 (ein Monat, 16 Rechnungen). Das Prüfskript dazu ist entfernt, es steht noch in der Git-Historie (Commit `c9b7bba`).
 
 - Ein persönlicher Token darf Rechnungen, Dateien und Firmenprofil lesen.
 - Limit: 1000 Anfragen pro Minute und Firma.

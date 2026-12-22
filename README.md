@@ -43,3 +43,9 @@ npm run test:e2e
 Die Tests verwenden ein simuliertes bexio mit erfundenen Daten. Im Codespace startet das Programm absichtlich nicht, weil der Token nur auf das eigene Gerät gehört.
 
 Aufbau und Entscheide: [docs/architecture.md](docs/architecture.md)
+
+## Copyright und Haftung
+
+© 2026 AlpineLink GmbH. Alle Rechte vorbehalten.
+
+Unabhängiges Werkzeug, kein Angebot der bexio AG. Die Nutzung erfolgt auf eigenes Risiko. Die AlpineLink GmbH schliesst jede Haftung für Schäden aus der Nutzung dieses Programms aus, soweit gesetzlich zulässig. Das gilt insbesondere für unvollständige oder fehlerhafte Exporte und für Datenverlust.

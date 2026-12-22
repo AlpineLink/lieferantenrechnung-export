@@ -5,7 +5,7 @@ import { istVorlage, STANDARDVORLAGE, type Vorlage } from "../../packages/core/n
 import { istObjekt } from "../../packages/core/typen.ts";
 
 /** Bei einer inhaltlichen Änderung des Haftungshinweises erhöhen. */
-export const HAFTUNG_VERSION = 1;
+export const HAFTUNG_VERSION = 2;
 
 /** Enthält bewusst weder Token noch Rechnungsdaten. */
 export interface Einstellungen {
