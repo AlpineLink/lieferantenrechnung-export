@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+export/
+lieferantenrechnungen-export*/
+*.part
+test-results/
+playwright-report/

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lieferantenrechnungen-Export</title>
+<link rel="stylesheet" href="/ui/style.css">
+<script type="module" src="/ui/app.js"></script>
+</head>
+<body>
+<header class="kopf">
+  <div>
+    <h1 data-text="titel"></h1>
+    <p id="firma" class="leise"></p>
+  </div>
+  <div class="reihe">
+    <button type="button" id="vergessen" data-text="tokenVergessen" hidden></button>
+    <button type="button" id="beenden" data-text="beenden"></button>
+  </div>
+</header>
+<main>
+  <p id="meldung" role="alert" hidden></p>
+
+  <section id="s-haftung" hidden aria-labelledby="h-haftung">
+    <h2 id="h-haftung" tabindex="-1" data-text="haftungTitel"></h2>
+    <p data-text="haftungText"></p>
+    <p data-text="aufbewahrung"></p>
+    <form id="f-haftung">
+      <label class="wahl"><input type="checkbox" id="haftung" required> <span data-text="haftungBestaetigen"></span></label>
+      <button class="haupt" data-text="weiter"></button>
+    </form>
+  </section>
+
+  <section id="s-token" hidden aria-labelledby="h-token">
+    <h2 id="h-token" tabindex="-1" data-text="tokenTitel"></h2>
+    <ol>
+      <li><a href="https://developer.bexio.com/pat" target="_blank" rel="noopener noreferrer" data-text="tokenSchritt1"></a></li>
+      <li data-text="tokenSchritt2"></li>
+      <li data-text="tokenSchritt3"></li>
+    </ol>
+    <form id="f-token">
+      <label for="token" data-text="tokenFeld"></label>
+      <input type="password" id="token" required autocomplete="off" spellcheck="false" aria-describedby="token-hinweis">
+      <p id="token-hinweis" class="leise" data-text="tokenHinweis"></p>
+      <button class="haupt" data-text="verbinden"></button>
+    </form>
+  </section>
+
+  <section id="s-auswahl" hidden aria-labelledby="h-auswahl">
+    <h2 id="h-auswahl" tabindex="-1" data-text="auswahlTitel"></h2>
+    <form id="f-auswahl">
+      <div class="reihe" id="schnellwahl" role="group" data-label="schnellwahl"></div>
+      <div class="reihe">
+        <label><span data-text="von"></span><input type="date" id="von" required></label>
+        <label><span data-text="bis"></span><input type="date" id="bis" required></label>
+      </div>
+      <fieldset><legend data-text="status"></legend><div class="reihe" id="gruppen"></div></fieldset>
+      <button class="haupt" data-text="laden"></button>
+    </form>
+  </section>
+
+  <section id="s-vorschau" hidden aria-labelledby="h-vorschau">
+    <h2 id="h-vorschau" tabindex="-1" data-text="vorschauTitel"></h2>
+    <dl id="zahlen" class="zahlen"></dl>
+    <div id="mit-rechnungen">
+      <h3 data-text="namenTitel"></h3>
+      <ol id="bausteine" class="bausteine" data-label="gewaehlt"></ol>
+      <div class="reihe" id="verfuegbar" role="group" data-label="verfuegbar"></div>
+      <label class="kurz"><span data-text="trennzeichen"></span><select id="trennzeichen"></select></label>
+      <p><span data-text="beispiel"></span> <output id="beispiel"></output></p>
+      <div class="tabelle" tabindex="0" role="region" data-label="tabelle">
+        <table>
+          <thead><tr id="spalten"></tr></thead>
+          <tbody id="zeilen"></tbody>
+        </table>
+      </div>
+      <form id="f-export">
+        <label for="zielordner" data-text="zielordner"></label>
+        <input type="text" id="zielordner" required spellcheck="false" autocomplete="off" aria-describedby="ziel-hinweis">
+        <p id="ziel-hinweis" class="leise" data-text="zielHinweis"></p>
+        <button class="haupt" id="exportieren" data-text="exportieren"></button>
+      </form>
+    </div>
+  </section>
+
+  <section id="s-export" hidden aria-labelledby="h-export">
+    <h2 id="h-export" tabindex="-1" data-text="exportTitel"></h2>
+    <progress id="balken" max="1" value="0" data-label="fortschritt"></progress>
+    <p id="fortschritt"></p>
+    <p id="pause" class="leise" role="status"></p>
+    <button type="button" id="abbrechen" data-text="abbrechen"></button>
+    <div id="ergebnis" hidden>
+      <p id="zusammenfassung" role="status"></p>
+      <p><span data-text="ordner"></span> <code id="ordner"></code></p>
+      <div id="fehlerbereich" hidden>
+        <h3 data-text="fehlerTitel"></h3>
+        <ul id="fehlerliste" class="fehlerliste"></ul>
+        <button type="button" id="alle-wiederholen" data-text="alleWiederholen"></button>
+      </div>
+      <button type="button" class="haupt" id="neu" data-text="neuerExport"></button>
+    </div>
+  </section>
+
+  <section id="s-ende" hidden aria-labelledby="h-ende">
+    <h2 id="h-ende" tabindex="-1" data-text="endeTitel"></h2>
+    <p data-text="endeText"></p>
+    <p><a href="https://developer.bexio.com/pat" target="_blank" rel="noopener noreferrer" data-text="tokenLoeschen"></a></p>
+  </section>
+</main>
+<footer class="leise" data-text="fuss"></footer>
+</body>
+</html>
