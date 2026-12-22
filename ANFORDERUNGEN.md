@@ -232,7 +232,7 @@ Fusszeile auf jeder Ansicht:
 ### Etappe 1: Lokales Programm
  
 - [ ] Alle Muss-Anforderungen
-- [ ] Test mit dem eigenen bexio-Konto, Abgleich mit dem Excel-Export
+- [x] Test mit dem eigenen bexio-Konto, Abgleich mit dem Excel-Export
 - [ ] Test auf macOS und Windows
 - [ ] README mit Installation, Token-Anleitung und Token-Löschung
  
@@ -246,7 +246,7 @@ Fusszeile auf jeder Ansicht:
  
 ## 9. Abnahmekriterien Etappe 1
  
-- [ ] Für einen Testmonat stimmen Anzahl und Summe je Währung mit dem Excel-Export aus bexio überein.
+- [x] Für einen Testmonat stimmen Anzahl und Summe je Währung mit dem Excel-Export aus bexio überein.
 - [ ] Jede gewählte Rechnung steht in der CSV, auch ohne Beleg.
 - [ ] Zwei Rechnungen mit gleichem erzeugtem Namen ergeben zwei Dateien.
 - [ ] Ein Lieferantenname wie `../../Test` schreibt keine Datei ausserhalb des Zielordners.
@@ -275,7 +275,7 @@ Fusszeile auf jeder Ansicht:
 ## 11. Offene Fragen
  
 1. Soll das Angebot gratis bleiben, und wer leistet Support?
-2. Unter welcher Lizenz wird der Quellcode veröffentlicht?
+2. ~~Unter welcher Lizenz wird der Quellcode veröffentlicht?~~ Entschieden am 22.12.2026: MIT.
 3. ~~Tritt die AlpineLink GmbH als Herausgeberin auf?~~ Entschieden am 22.12.2026: Ja.
 4. Gilt Ziffer 4.4 der Marketplace-AGB für kundeneigene Tokens?
 5. Reicht Chrome und Edge für Etappe 2, oder braucht es auch Firefox und Safari?

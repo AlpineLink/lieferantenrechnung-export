@@ -6,7 +6,9 @@ Unabhängiges Werkzeug, kein Angebot der bexio AG. Der Export ist eine Arbeitsko
 
 ## Installation
 
-Voraussetzung: [Node.js](https://nodejs.org) 24 LTS oder neuer, macOS oder Windows.
+Voraussetzung: [Node.js](https://nodejs.org) 24 LTS oder neuer.
+
+Getestet auf macOS. **Unter Windows ist das Programm noch nicht getestet.**
 
 Im Terminal in den Projektordner wechseln und einmalig ausführen:
 
@@ -44,8 +46,8 @@ Die Tests verwenden ein simuliertes bexio mit erfundenen Daten. Im Codespace sta
 
 Aufbau und Entscheide: [docs/architecture.md](docs/architecture.md)
 
-## Copyright und Haftung
+## Copyright, Lizenz und Haftung
 
-© 2026 AlpineLink GmbH. Alle Rechte vorbehalten.
+© 2026 AlpineLink GmbH. Lizenziert unter der [MIT-Lizenz](LICENSE).
 
 Unabhängiges Werkzeug, kein Angebot der bexio AG. Die Nutzung erfolgt auf eigenes Risiko. Die AlpineLink GmbH schliesst jede Haftung für Schäden aus der Nutzung dieses Programms aus, soweit gesetzlich zulässig. Das gilt insbesondere für unvollständige oder fehlerhafte Exporte und für Datenverlust.

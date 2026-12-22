@@ -58,8 +58,11 @@ Mit echtem Konto geprüft am 22.12.2026 (ein Monat, 16 Rechnungen). Das Prüfskr
 - Die Suche nach `uuid` funktioniert.
 - Der Download kommt direkt von `api.bexio.com`, ohne Umleitung. Die Grösse stimmt mit `size_in_bytes` überein.
 
+## Stand der Abnahme
+
+Abgleich von Anzahl und Summe mit dem Excel-Export aus bexio auf macOS mit echtem Konto: stimmt (22.12.2026, bestätigt durch Laurin Berli).
+
 ## Noch offen in Etappe 1
 
-- Abgleich mit dem Excel-Export aus bexio
-- Test auf macOS und Windows mit echtem Konto
+- Test unter Windows
 - Später: F-33 (Unterordner), F-46 (nur fehlende Belege laden), Kann-Anforderungen
